@@ -33,7 +33,7 @@
       https://github.com/folio-org/tech-council/blob/master/MODULE_ACCEPTANCE_CRITERIA.MD
     -->
     <liquibase.version>4.33.0</liquibase.version>
-    <postgresql.version>42.7.14</postgresql.version>
+    <postgresql.version>42.7.15</postgresql.version>
     <commons-lang3.version>3.22.0</commons-lang3.version>
 
     <junit.version>6.1.3</junit.version>
@@ -48,7 +48,7 @@
     <maven-release-plugin.version>3.3.1</maven-release-plugin.version>
     <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
     <folio-java-checkstyle.version>1.2.0</folio-java-checkstyle.version>
-    <checkstyle.version>14.4.0</checkstyle.version>
+    <checkstyle.version>14.5.0</checkstyle.version>
   </properties>
 
   <dependencyManagement>
